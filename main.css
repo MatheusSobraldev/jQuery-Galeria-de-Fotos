@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body{
+    background-color: #D1805F;
+}
+
+header{
+    background-color: #D1805F;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    color: #EDE3D2;
+    text-transform: uppercase;
+    border-bottom: 16px solid #924729;
+}
+
+header button{
+    margin-left: 16px;
+    cursor: pointer;
+    background-color: rgb(7, 141, 96);
+    border: none;
+}
+
+form{
+    padding: 8px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 100px;
+    border:2px solid #EDE3D2;
+    background-color: #343148;
+    display: none;
+}
+
+form h2 {
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    color: #EDE3D2;
+
+}
+
+form input,
+button{
+    padding: 8px;
+    font-style:italic;
+
+}
+
+form button{
+    background-color: rgb(7, 141, 96);
+    cursor: pointer;
+    border: none;
+    color: aliceblue;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+#botao-cancelar{
+    background-color: rgb(124, 8, 8);
+}
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+ul li{
+    max-width: 25%;
+    list-style: none;
+    position: relative;
+    max-height: 200px;
+    overflow: hidden;
+}
+
+ul li img{
+    width: 100%;
+}
+
+.overlay-imagem-link{
+    padding: 16px;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.7);
+    width: 100%;
+    opacity: 0;
+    transition: all ease .5s;
+}
+
+.overlay-imagem-link a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+ul li:hover .overlay-imagem-link{
+    opacity: 1;
+}
+
